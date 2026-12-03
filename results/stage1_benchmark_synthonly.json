@@ -1,0 +1,314 @@
+{
+ "Round 1: clean only": {
+  "clean": {
+   "split": "test_clean",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9796354315009969,
+   "precision": 0.9320127899414697,
+   "dots_right_given_found": 0.9673499055095217,
+   "cell_accuracy": 0.9476502420962689,
+   "dot_errors_by_position": [
+    173,
+    394,
+    112,
+    377,
+    427,
+    292
+   ]
+  },
+  "faint": {
+   "split": "test_faint",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8591854172600398,
+   "precision": 0.8933309642264866,
+   "dots_right_given_found": 0.838526818272227,
+   "cell_accuracy": 0.720450014240957,
+   "dot_errors_by_position": [
+    953,
+    1864,
+    653,
+    1767,
+    1808,
+    864
+   ]
+  },
+  "erased": {
+   "split": "test_erased",
+   "images": 60,
+   "cells": 33319,
+   "found": 0.9486479186050002,
+   "precision": 0.8706958294308853,
+   "dots_right_given_found": 0.9178688939508985,
+   "cell_accuracy": 0.8707344157987935,
+   "dot_errors_by_position": [
+    486,
+    768,
+    390,
+    809,
+    986,
+    535
+   ]
+  },
+  "ghost": {
+   "split": "test_ghost",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8813443463400741,
+   "precision": 0.5315742458599602,
+   "dots_right_given_found": 0.8813340227507755,
+   "cell_accuracy": 0.7767587581885502,
+   "dot_errors_by_position": [
+    1171,
+    1545,
+    961,
+    1351,
+    1422,
+    1256
+   ]
+  },
+  "misaligned": {
+   "split": "test_misaligned",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9637140415835944,
+   "precision": 0.912759643916914,
+   "dots_right_given_found": 0.9615202742640974,
+   "cell_accuracy": 0.9266305895756195,
+   "dot_errors_by_position": [
+    213,
+    502,
+    188,
+    461,
+    501,
+    300
+   ]
+  },
+  "flat_light": {
+   "split": "test_flat_light",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.17636001139276558,
+   "precision": 0.8583310230108123,
+   "dots_right_given_found": 0.9081072351421189,
+   "cell_accuracy": 0.16015380233551696,
+   "dot_errors_by_position": [
+    86,
+    215,
+    101,
+    227,
+    205,
+    96
+   ]
+  }
+ },
+ "Round 2: + flat lighting": {
+  "clean": {
+   "split": "test_clean",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9731130731985189,
+   "precision": 0.9211398991669139,
+   "dots_right_given_found": 0.953901539542235,
+   "cell_accuracy": 0.9282540586727428,
+   "dot_errors_by_position": [
+    222,
+    509,
+    172,
+    521,
+    493,
+    421
+   ]
+  },
+  "faint": {
+   "split": "test_faint",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9209911706066648,
+   "precision": 0.897698564726132,
+   "dots_right_given_found": 0.8821437407224146,
+   "cell_accuracy": 0.8124465964112788,
+   "dot_errors_by_position": [
+    649,
+    1378,
+    336,
+    1295,
+    1296,
+    656
+   ]
+  },
+  "erased": {
+   "split": "test_erased",
+   "images": 60,
+   "cells": 33319,
+   "found": 0.9374831177406284,
+   "precision": 0.8500748401143012,
+   "dots_right_given_found": 0.8875336150595466,
+   "cell_accuracy": 0.8320477805456347,
+   "dot_errors_by_position": [
+    630,
+    1056,
+    636,
+    1139,
+    1210,
+    810
+   ]
+  },
+  "ghost": {
+   "split": "test_ghost",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8633722586157789,
+   "precision": 0.5755159385620171,
+   "dots_right_given_found": 0.8826246165011711,
+   "cell_accuracy": 0.7620336086585019,
+   "dot_errors_by_position": [
+    928,
+    1480,
+    819,
+    1285,
+    1249,
+    1140
+   ]
+  },
+  "misaligned": {
+   "split": "test_misaligned",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9531187695813159,
+   "precision": 0.9084344544886934,
+   "dots_right_given_found": 0.9480635907243605,
+   "cell_accuracy": 0.9036172030760468,
+   "dot_errors_by_position": [
+    279,
+    612,
+    228,
+    571,
+    588,
+    449
+   ]
+  },
+  "flat_light": {
+   "split": "test_flat_light",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8401025348903446,
+   "precision": 0.8718630841535869,
+   "dots_right_given_found": 0.8818822891239491,
+   "cell_accuracy": 0.7408715465679294,
+   "dot_errors_by_position": [
+    711,
+    1266,
+    477,
+    1258,
+    1162,
+    724
+   ]
+  }
+ },
+ "Round 3: + flat + faint": {
+  "clean": {
+   "split": "test_clean",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9691825690686414,
+   "precision": 0.9171967654986523,
+   "dots_right_given_found": 0.9453685200423181,
+   "cell_accuracy": 0.9162346909712332,
+   "dot_errors_by_position": [
+    285,
+    603,
+    208,
+    566,
+    590,
+    525
+   ]
+  },
+  "faint": {
+   "split": "test_faint",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9331529478780974,
+   "precision": 0.895751312335958,
+   "dots_right_given_found": 0.8963464884168116,
+   "cell_accuracy": 0.8364283679863287,
+   "dot_errors_by_position": [
+    567,
+    1178,
+    334,
+    1131,
+    1163,
+    673
+   ]
+  },
+  "erased": {
+   "split": "test_erased",
+   "images": 60,
+   "cells": 33319,
+   "found": 0.9253278909931271,
+   "precision": 0.8430911427711997,
+   "dots_right_given_found": 0.8631247770101521,
+   "cell_accuracy": 0.7986734295747171,
+   "dot_errors_by_position": [
+    806,
+    1321,
+    832,
+    1313,
+    1438,
+    1050
+   ]
+  },
+  "ghost": {
+   "split": "test_ghost",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.853859299344916,
+   "precision": 0.5613834687839406,
+   "dots_right_given_found": 0.8650055038526969,
+   "cell_accuracy": 0.7385929934491597,
+   "dot_errors_by_position": [
+    1121,
+    1670,
+    968,
+    1452,
+    1433,
+    1373
+   ]
+  },
+  "misaligned": {
+   "split": "test_misaligned",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9488749643976075,
+   "precision": 0.904758025093694,
+   "dots_right_given_found": 0.939576767221972,
+   "cell_accuracy": 0.8915408715465679,
+   "dot_errors_by_position": [
+    334,
+    697,
+    274,
+    654,
+    674,
+    565
+   ]
+  },
+  "flat_light": {
+   "split": "test_flat_light",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.819624038735403,
+   "precision": 0.8789285605204483,
+   "dots_right_given_found": 0.8791048406713695,
+   "cell_accuracy": 0.7205354599829108,
+   "dot_errors_by_position": [
+    682,
+    1248,
+    478,
+    1265,
+    1187,
+    703
+   ]
+  }
+ }
+}

@@ -1,6 +1,9 @@
-"""Two summary graphs for the video:
-1. rounds: how adding the worst corruption to training changes each condition
-2. sim-to-real: synthetic math pages vs real photos, for every model
+"""Summary graphs for the synthetic-only Stage 1 experiment (trained only on OpenCV pages, from COCO weights).
+
+1. rounds.png       corruption benchmark per training round (synthetic test pages)
+2. sim_to_real.png  synthetic test pages vs real photos (Angelina) vs real scans (DSBI)
+
+    python stage1/plot_summary.py
 """
 import json
 from pathlib import Path
@@ -13,38 +16,48 @@ R = ROOT / "runs" / "stage1"
 CONDS = ["clean", "faint", "erased", "ghost", "misaligned", "flat_light"]
 LAB = {"clean": "Clean", "faint": "Faint dots", "erased": "Erasure traces", "ghost": "Ghost dots",
        "misaligned": "Misaligned", "flat_light": "Flat lighting"}
+COLS = ["#9aa5b1", "#2a6fdb", "#2f9e6e", "#d9822b"]
 
-rounds = json.load(open(R / "benchmark_rounds" / "results.json"))
-final = json.load(open(R / "benchmark_final" / "results.json"))
-real = json.load(open(R / "real_test_results.json"))
+
+def style(ax, ylabel):
+    ax.set_ylim(0, 122)
+    ax.set_ylabel(ylabel)
+    ax.grid(axis="y", alpha=0.3)
+    ax.spines[["top", "right"]].set_visible(False)
+
+
+synth = json.load(open(R / "benchmark_synthonly" / "results.json"))
+real = json.load(open(R / "real_test_synthonly.json"))
 
 # 1) rounds
 fig, ax = plt.subplots(figsize=(11, 4.5))
-cols = ["#9aa5b1", "#2a6fdb", "#2f9e6e"]
-x, n = np.arange(len(CONDS)), len(rounds)
-for i, (name, res) in enumerate(rounds.items()):
-    v = [res[c]["cell_accuracy"] * 100 for c in CONDS]
-    b = ax.bar(x + (i - (n - 1) / 2) * 0.8 / n, v, 0.8 / n, label=name, color=cols[i])
+x, n = np.arange(len(CONDS)), len(synth)
+for i, (name, res) in enumerate(synth.items()):
+    b = ax.bar(x + (i - (n - 1) / 2) * 0.8 / n, [res[c]["cell_accuracy"] * 100 for c in CONDS], 0.8 / n,
+               label=name, color=COLS[i])
     ax.bar_label(b, fmt="%.0f", fontsize=8, padding=2)
-ax.set_xticks(x, [LAB[c] for c in CONDS]); ax.set_ylim(0, 122); ax.set_ylabel("Cells read correctly (%)")
-ax.set_title("Fixing the worst corruption first: flat lighting 17% -> 70% after adding it to training")
-ax.legend(frameon=False, loc="upper center", ncol=3); ax.grid(axis="y", alpha=0.3); ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout(); fig.savefig(R / "rounds.png", dpi=150)
+ax.set_xticks(x, [LAB[c] for c in CONDS])
+style(ax, "Cells read correctly (%)")
+f1, f2 = synth["Round 1: clean only"]["flat_light"]["cell_accuracy"], synth["Round 2: + flat lighting"]["flat_light"]["cell_accuracy"]
+ax.set_title(f"Synthetic-only training, worst corruption first: flat lighting {f1:.0%} -> {f2:.0%}")
+ax.legend(frameon=False, loc="upper center", ncol=3)
+fig.tight_layout()
+fig.savefig(R / "rounds.png", dpi=150)
 
 # 2) sim-to-real
-order = [("Angelina only", "Angelina only"), ("Synthetic clean only", "Synthetic clean only"),
-         ("Synthetic +flat +faint", "Round 3: + flat + faint"), ("Mixed: synthetic + Angelina", "Mixed: synthetic + Angelina")]
-fig, ax = plt.subplots(figsize=(10, 4.5))
-x = np.arange(len(order))
-syn = [final[k]["clean"]["cell_accuracy"] * 100 for k, _ in order]
-rl = [real[k]["cell_accuracy"] * 100 for _, k in order]
-b1 = ax.bar(x - 0.2, syn, 0.4, label="Synthetic UEB math pages (60, clean)", color="#2a6fdb")
-b2 = ax.bar(x + 0.2, rl, 0.4, label="Real photos (Angelina user uploads, 50)", color="#d9822b")
-for b in (b1, b2):
+names = list(synth)
+fig, ax = plt.subplots(figsize=(11, 4.5))
+x = np.arange(len(names))
+series = [("Synthetic math pages (60, held out)", [synth[k]["clean"]["cell_accuracy"] for k in names]),
+          ("Real photos: Angelina (284)", [real[k]["angelina_photos"]["cell_accuracy"] for k in names]),
+          ("Real scans: DSBI (110)", [real[k]["dsbi_scans"]["cell_accuracy"] for k in names])]
+for i, (lab, vals) in enumerate(series):
+    b = ax.bar(x + (i - 1) * 0.27, [v * 100 for v in vals], 0.27, label=lab, color=COLS[i + 1])
     ax.bar_label(b, fmt="%.0f", fontsize=9, padding=2)
-ax.set_xticks(x, ["Angelina only", "Synthetic only", "Synthetic\n+flat +faint", "Mixed:\nsynthetic + Angelina"])
-ax.set_ylim(0, 122); ax.set_ylabel("Cells read correctly (%)")
-ax.set_title("Sim-to-real: synthetic-only training forgets real photos; mixing both is best on both")
-ax.legend(frameon=False, loc="upper center", ncol=2); ax.grid(axis="y", alpha=0.3); ax.spines[["top", "right"]].set_visible(False)
-fig.tight_layout(); fig.savefig(R / "sim_to_real.png", dpi=150)
-print("saved rounds.png and sim_to_real.png")
+ax.set_xticks(x, names)
+style(ax, "Cells read correctly (%)")
+ax.set_title("Sim-to-real gap: trained only on synthetic pages, tested on real braille never seen in training")
+ax.legend(frameon=False, loc="upper center", ncol=3)
+fig.tight_layout()
+fig.savefig(R / "sim_to_real.png", dpi=150)
+print("saved", R / "rounds.png", "and", R / "sim_to_real.png")

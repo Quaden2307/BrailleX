@@ -1,0 +1,314 @@
+{
+ "Round 1: clean only": {
+  "angelina_photos": {
+   "images": 334,
+   "cells": 85263,
+   "found": 0.37658773442173044,
+   "cell_accuracy": 0.11679157430538452
+  },
+  "angelina_by_split": [
+   {
+    "split": "train",
+    "images": 235,
+    "cells": 57551,
+    "found": 0.38451112925926567,
+    "precision": 0.18793365548752006,
+    "dots_right_given_found": 0.29965204030909665,
+    "cell_accuracy": 0.11521954440409377,
+    "dot_errors_by_position": [
+     4915,
+     7514,
+     6305,
+     5456,
+     5224,
+     4806
+    ]
+   },
+   {
+    "split": "val",
+    "images": 49,
+    "cells": 14699,
+    "found": 0.4253350568065855,
+    "precision": 0.25577875056253324,
+    "dots_right_given_found": 0.28087012156110047,
+    "cell_accuracy": 0.11946390910946322,
+    "dot_errors_by_position": [
+     1430,
+     2117,
+     1821,
+     1592,
+     1515,
+     1432
+    ]
+   },
+   {
+    "split": "test",
+    "images": 50,
+    "cells": 13013,
+    "found": 0.28648274802120954,
+    "precision": 0.22433505837044168,
+    "dots_right_given_found": 0.42140557939914164,
+    "cell_accuracy": 0.1207254284177361,
+    "dot_errors_by_position": [
+     747,
+     962,
+     779,
+     760,
+     647,
+     571
+    ]
+   }
+  ],
+  "dsbi_scans": {
+   "split": "all",
+   "images": 110,
+   "cells": 45627,
+   "found": 0.39294715848072415,
+   "precision": 0.25214468539926305,
+   "dots_right_given_found": 0.24546823581906407,
+   "cell_accuracy": 0.09645604576237754,
+   "dot_errors_by_position": [
+    4250,
+    5569,
+    6175,
+    4907,
+    5175,
+    5352
+   ]
+  }
+ },
+ "Round 2: + flat lighting": {
+  "angelina_photos": {
+   "images": 334,
+   "cells": 85263,
+   "found": 0.298054255656029,
+   "cell_accuracy": 0.09390943316561698
+  },
+  "angelina_by_split": [
+   {
+    "split": "train",
+    "images": 235,
+    "cells": 57551,
+    "found": 0.3065454987749996,
+    "precision": 0.23515455260386814,
+    "dots_right_given_found": 0.3035370139439973,
+    "cell_accuracy": 0.09304790533613665,
+    "dot_errors_by_position": [
+     3385,
+     6300,
+     4399,
+     4266,
+     3753,
+     4569
+    ]
+   },
+   {
+    "split": "val",
+    "images": 49,
+    "cells": 14699,
+    "found": 0.3265528267229063,
+    "precision": 0.28165708250205373,
+    "dots_right_given_found": 0.294375,
+    "cell_accuracy": 0.09612898836655555,
+    "dot_errors_by_position": [
+     955,
+     1732,
+     1204,
+     1125,
+     979,
+     1182
+    ]
+   },
+   {
+    "split": "test",
+    "images": 50,
+    "cells": 13013,
+    "found": 0.22831015138707447,
+    "precision": 0.19567937825199236,
+    "dots_right_given_found": 0.41703130259171994,
+    "cell_accuracy": 0.09521247982786445,
+    "dot_errors_by_position": [
+     524,
+     807,
+     590,
+     594,
+     449,
+     514
+    ]
+   }
+  ],
+  "dsbi_scans": {
+   "split": "all",
+   "images": 110,
+   "cells": 45627,
+   "found": 0.14425669011769346,
+   "precision": 0.14508343068750412,
+   "dots_right_given_found": 0.29808568824065634,
+   "cell_accuracy": 0.043000854757051746,
+   "dot_errors_by_position": [
+    1420,
+    2078,
+    1994,
+    1793,
+    1732,
+    1734
+   ]
+  }
+ },
+ "Round 3: + flat + faint": {
+  "angelina_photos": {
+   "images": 334,
+   "cells": 85263,
+   "found": 0.24381032804381736,
+   "cell_accuracy": 0.06885753492136097
+  },
+  "angelina_by_split": [
+   {
+    "split": "train",
+    "images": 235,
+    "cells": 57551,
+    "found": 0.24633803061632292,
+    "precision": 0.18003225519702337,
+    "dots_right_given_found": 0.2671228045425689,
+    "cell_accuracy": 0.06580250560372539,
+    "dot_errors_by_position": [
+     2955,
+     5681,
+     3712,
+     3466,
+     3160,
+     4067
+    ]
+   },
+   {
+    "split": "val",
+    "images": 49,
+    "cells": 14699,
+    "found": 0.2717191645690183,
+    "precision": 0.21910143178451918,
+    "dots_right_given_found": 0.2513770655983976,
+    "cell_accuracy": 0.06830396625620791,
+    "dot_errors_by_position": [
+     895,
+     1661,
+     1075,
+     984,
+     858,
+     1131
+    ]
+   },
+   {
+    "split": "test",
+    "images": 50,
+    "cells": 13013,
+    "found": 0.20110658572197035,
+    "precision": 0.17382929259382265,
+    "dots_right_given_found": 0.4126862820022927,
+    "cell_accuracy": 0.0829939291477753,
+    "dot_errors_by_position": [
+     440,
+     728,
+     561,
+     515,
+     387,
+     505
+    ]
+   }
+  ],
+  "dsbi_scans": {
+   "split": "all",
+   "images": 110,
+   "cells": 45627,
+   "found": 0.10559537116181208,
+   "precision": 0.08869334707853171,
+   "dots_right_given_found": 0.28953922789539227,
+   "cell_accuracy": 0.030574002235518444,
+   "dot_errors_by_position": [
+    1032,
+    1530,
+    1521,
+    1305,
+    1294,
+    1358
+   ]
+  }
+ },
+ "Reference: trained on Angelina": {
+  "angelina_photos": {
+   "images": 334,
+   "cells": 85263,
+   "found": 0.8770158216342376,
+   "cell_accuracy": 0.8060940853594173
+  },
+  "angelina_by_split": [
+   {
+    "split": "train",
+    "images": 235,
+    "cells": 57551,
+    "found": 0.9385762193532693,
+    "precision": 0.9100650335276477,
+    "dots_right_given_found": 0.9254295023696683,
+    "cell_accuracy": 0.8685861236121005,
+    "dot_errors_by_position": [
+     426,
+     958,
+     723,
+     777,
+     1704,
+     1292
+    ]
+   },
+   {
+    "split": "val",
+    "images": 49,
+    "cells": 14699,
+    "found": 0.9363221987890332,
+    "precision": 0.907909492710601,
+    "dots_right_given_found": 0.925524958221318,
+    "cell_accuracy": 0.8665895639159127,
+    "dot_errors_by_position": [
+     100,
+     246,
+     168,
+     188,
+     392,
+     351
+    ]
+   },
+   {
+    "split": "test",
+    "images": 50,
+    "cells": 13013,
+    "found": 0.537769922385307,
+    "precision": 0.6317595016701273,
+    "dots_right_given_found": 0.857959416976279,
+    "cell_accuracy": 0.46138476907707676,
+    "dot_errors_by_position": [
+     148,
+     307,
+     188,
+     234,
+     336,
+     282
+    ]
+   }
+  ],
+  "dsbi_scans": {
+   "split": "all",
+   "images": 110,
+   "cells": 45627,
+   "found": 0.5299055383873583,
+   "precision": 0.7248471039693009,
+   "dots_right_given_found": 0.5651005045909504,
+   "cell_accuracy": 0.29944988712823545,
+   "dot_errors_by_position": [
+    2689,
+    3362,
+    2063,
+    2659,
+    3697,
+    3985
+   ]
+  }
+ }
+}

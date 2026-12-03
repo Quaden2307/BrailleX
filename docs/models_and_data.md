@@ -4,11 +4,14 @@ What the data/model side provides, and how to call it.
 
 ## Stage 1: photo to braille cells
 
-- Weights: `models/stage1/mixed_synth_angelina.pt` (YOLOv8 nano, about 6 MB). This is the best model on both synthetic math pages and real photos; use it in the app. The other files in `models/stage1/` are the experiment models.
+- Weights: `models/stage1/synthonly_r1_clean.pt` (YOLOv8 nano, about 6 MB). It was trained **only on synthetic pages**, starting from COCO weights. Real data (Angelina, DSBI) is used only for testing.
+  - It reads 95% of cells correctly on held-out synthetic math pages, but only 12% on real Angelina photos and 10% on real DSBI scans. That gap is the honest MVP result.
+  - Rounds 2 and 3 (`synthonly_r2_flat.pt`, `synthonly_r3_flat_faint.pt`) handle synthetic flat lighting and faint dots better, but they do worse on real images.
+  - `models/stage1/angelina_trained/` holds comparison models that saw Angelina in training. See `results/angelina_trained/README.md`. Don't present them as the main result.
 - Run it with:
   ```python
   from ultralytics import YOLO
-  model = YOLO("models/stage1/mixed_synth_angelina.pt")
+  model = YOLO("models/stage1/synthonly_r1_clean.pt")
   res = model.predict(image, imgsz=1024, conf=0.25, max_det=1500)[0]
   ```
   - `max_det=1500` matters: a page can have 600+ cells and the default of 300 silently drops the rest.
@@ -47,7 +50,8 @@ What the data/model side provides, and how to call it.
 
 | Path | Contents |
 |---|---|
-| `stage1/angelina_yolo/` | Angelina photos in YOLO format. Train 235 (incl. 44 non-braille), val 49, test 50 real user uploads |
+| `stage1/angelina_yolo/` | Angelina photos in YOLO format (real test data: 284 braille photos + 44 non-braille). Folder splits follow Angelina's own lists |
+| `stage1/dsbi_yolo/` | DSBI scans in YOLO format (real test data: 110 double-sided pages, 45,627 cells) |
 | `stage1/synthetic/images/train`, `val` | Clean synthetic UEB math pages (300 / 50) |
 | `stage1/synthetic/images/test_<condition>` | The same 60 pages under each condition: clean, faint, erased, ghost, misaligned, flat_light |
 | `stage1/synthetic/pages/` | Per-page ground-truth braille lines + LaTeX |
