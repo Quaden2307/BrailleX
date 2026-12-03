@@ -1,0 +1,11 @@
+# Models and data (Mark). Only needed to train, or to run the YOLO reader / transformer.
+ultralytics
+opencv-python
+torch
+sympy
+
+# MathCAT (MathML -> UEB braille) is NOT on PyPI. It is a Rust library, and its Python bindings
+# (https://github.com/NSoiffer/MathCATForPython) are packaged for the NVDA screen reader on
+# Windows, so on macOS/Linux expect to build them from source with Rust. Budget time for that.
+# Fallback for the MVP grammar (numbers, + - x /, =, brackets, simple fractions, powers):
+# a small rule-based encoder on top of the UEB table in braille.py.

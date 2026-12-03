@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+.ipynb_checkpoints/
+.pytest_cache/
+
+# Models and data (too big / regenerable)
+weights/*
+!weights/.gitkeep
+*.pt
+*.pth
+*.onnx
+runs/
+data/train/
+data/raw/
+data/angelina/
+data/dsbi/
+data/test/images/
+
+# Results: keep results.csv and the real charts for the video.
+# Demo charts are made-up numbers for layout checks, so they never get committed.
+results/demo_*
+results/scratch/
+
+# Local settings and secrets (.claude/skills/ IS committed)
+.claude/settings.local.json
+.streamlit/secrets.toml
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

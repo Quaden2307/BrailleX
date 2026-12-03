@@ -1,0 +1,10 @@
+{"id": "sample-01", "image": null, "braille": "⠼⠁⠐⠖⠼⠃", "latex": "1+2"}
+{"id": "sample-02", "image": null, "braille": "⠼⠛⠐⠤⠼⠙", "latex": "7-4"}
+{"id": "sample-03", "image": null, "braille": "⠼⠉⠐⠦⠼⠑", "latex": "3\\times 5"}
+{"id": "sample-04", "image": null, "braille": "⠼⠓⠐⠌⠼⠃", "latex": "8\\div 2"}
+{"id": "sample-05", "image": null, "braille": "⠼⠁⠐⠖⠼⠃⠀⠐⠶⠀⠼⠉", "latex": "1+2=3"}
+{"id": "sample-06", "image": null, "braille": "⠼⠁⠃⠐⠖⠼⠉⠚⠀⠐⠶⠀⠼⠙⠃", "latex": "12+30=42"}
+{"id": "sample-07", "image": null, "braille": "⠐⠣⠼⠃⠐⠖⠼⠉⠐⠜⠐⠦⠼⠙", "latex": "(2+3)\\times 4"}
+{"id": "sample-08", "image": null, "braille": "⠼⠃⠲⠑⠐⠖⠼⠁⠲⠑⠀⠐⠶⠀⠼⠙", "latex": "2.5+1.5=4"}
+{"id": "sample-09", "image": null, "braille": "⠼⠁⠌⠃⠐⠖⠼⠁⠌⠙", "latex": "\\frac{1}{2}+\\frac{1}{4}"}
+{"id": "sample-10", "image": null, "braille": "⠼⠉⠔⠼⠃⠀⠐⠶⠀⠼⠊", "latex": "3^{2}=9"}
