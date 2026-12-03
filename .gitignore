@@ -1,0 +1,10 @@
+.venv/
+external/
+datasets/
+runs/
+logs/
+mathcat_cli/target/
+*.pt
+!models/**/*.pt
+__pycache__/
+.DS_Store

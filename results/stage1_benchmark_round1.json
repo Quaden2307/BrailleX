@@ -1,0 +1,210 @@
+{
+ "Angelina only": {
+  "clean": {
+   "split": "test_clean",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.3741099401879806,
+   "precision": 0.7826838279108569,
+   "dots_right_given_found": 0.5371145793681005,
+   "cell_accuracy": 0.20093990316149246,
+   "dot_errors_by_position": [
+    847,
+    3250,
+    1522,
+    1522,
+    1272,
+    2522
+   ]
+  },
+  "faint": {
+   "split": "test_faint",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.21273141555112504,
+   "precision": 0.6495347421514914,
+   "dots_right_given_found": 0.349176596599277,
+   "cell_accuracy": 0.07428083167188836,
+   "dot_errors_by_position": [
+    941,
+    2409,
+    1378,
+    1725,
+    1748,
+    1790
+   ]
+  },
+  "erased": {
+   "split": "test_erased",
+   "images": 60,
+   "cells": 33319,
+   "found": 0.3844353071820883,
+   "precision": 0.8084958656820047,
+   "dots_right_given_found": 0.4428136466546959,
+   "cell_accuracy": 0.17023320027611874,
+   "dot_errors_by_position": [
+    1423,
+    3448,
+    1722,
+    1635,
+    1589,
+    2621
+   ]
+  },
+  "ghost": {
+   "split": "test_ghost",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.3315294787809741,
+   "precision": 0.7260479041916168,
+   "dots_right_given_found": 0.4379725085910653,
+   "cell_accuracy": 0.14520079749359158,
+   "dot_errors_by_position": [
+    1024,
+    3638,
+    1628,
+    1615,
+    1518,
+    2813
+   ]
+  },
+  "misaligned": {
+   "split": "test_misaligned",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.33768157220165196,
+   "precision": 0.7667830811020566,
+   "dots_right_given_found": 0.5293522267206477,
+   "cell_accuracy": 0.17875249216747366,
+   "dot_errors_by_position": [
+    877,
+    3099,
+    1353,
+    1422,
+    1299,
+    2396
+   ]
+  },
+  "flat_light": {
+   "split": "test_flat_light",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.0,
+   "precision": 0.0,
+   "dots_right_given_found": 0.0,
+   "cell_accuracy": 0.0,
+   "dot_errors_by_position": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ]
+  }
+ },
+ "Synthetic clean baseline": {
+  "clean": {
+   "split": "test_clean",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9686414127029337,
+   "precision": 0.9387231223605399,
+   "dots_right_given_found": 0.9610985327413332,
+   "cell_accuracy": 0.9309598405012817,
+   "dot_errors_by_position": [
+    141,
+    438,
+    133,
+    312,
+    561,
+    455
+   ]
+  },
+  "faint": {
+   "split": "test_faint",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8398746795784676,
+   "precision": 0.9005894389640534,
+   "dots_right_given_found": 0.8352889310906131,
+   "cell_accuracy": 0.7015380233551695,
+   "dot_errors_by_position": [
+    826,
+    1804,
+    594,
+    1671,
+    1738,
+    933
+   ]
+  },
+  "erased": {
+   "split": "test_erased",
+   "images": 60,
+   "cells": 33319,
+   "found": 0.9331612593415168,
+   "precision": 0.8811426628124469,
+   "dots_right_given_found": 0.9081757365238646,
+   "cell_accuracy": 0.8474744139980191,
+   "dot_errors_by_position": [
+    496,
+    754,
+    499,
+    750,
+    1044,
+    703
+   ]
+  },
+  "ghost": {
+   "split": "test_ghost",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.8741099401879806,
+   "precision": 0.63570644406239,
+   "dots_right_given_found": 0.9025415444770284,
+   "cell_accuracy": 0.7889205354599829,
+   "dot_errors_by_position": [
+    701,
+    1145,
+    741,
+    1008,
+    1230,
+    1047
+   ]
+  },
+  "misaligned": {
+   "split": "test_misaligned",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.9466248931928225,
+   "precision": 0.9265939948144637,
+   "dots_right_given_found": 0.9580575279817066,
+   "cell_accuracy": 0.9069211050982626,
+   "dot_errors_by_position": [
+    227,
+    490,
+    191,
+    407,
+    562,
+    427
+   ]
+  },
+  "flat_light": {
+   "split": "test_flat_light",
+   "images": 60,
+   "cells": 35110,
+   "found": 0.19159783537453717,
+   "precision": 0.8508727548697192,
+   "dots_right_given_found": 0.8981715474951687,
+   "cell_accuracy": 0.17208772429507263,
+   "dot_errors_by_position": [
+    102,
+    269,
+    159,
+    255,
+    263,
+    232
+   ]
+  }
+ }
+}

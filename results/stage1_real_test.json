@@ -1,0 +1,87 @@
+{
+ "Angelina only": {
+  "split": "test",
+  "images": 50,
+  "cells": 13013,
+  "found": 0.537769922385307,
+  "precision": 0.6317595016701273,
+  "dots_right_given_found": 0.857959416976279,
+  "cell_accuracy": 0.46138476907707676,
+  "dot_errors_by_position": [
+   148,
+   307,
+   188,
+   234,
+   336,
+   282
+  ]
+ },
+ "Synthetic clean only": {
+  "split": "test",
+  "images": 50,
+  "cells": 13013,
+  "found": 0.2696534234995773,
+  "precision": 0.2583186101295642,
+  "dots_right_given_found": 0.4779139355941864,
+  "cell_accuracy": 0.12887112887112886,
+  "dot_errors_by_position": [
+   554,
+   736,
+   778,
+   511,
+   397,
+   469
+  ]
+ },
+ "Round 2: + flat": {
+  "split": "test",
+  "images": 50,
+  "cells": 13013,
+  "found": 0.2355336970721586,
+  "precision": 0.2690720744447371,
+  "dots_right_given_found": 0.4871125611745514,
+  "cell_accuracy": 0.11473142242373012,
+  "dot_errors_by_position": [
+   420,
+   619,
+   646,
+   388,
+   317,
+   408
+  ]
+ },
+ "Round 3: + flat + faint": {
+  "split": "test",
+  "images": 50,
+  "cells": 13013,
+  "found": 0.24183508798893413,
+  "precision": 0.2655248059399257,
+  "dots_right_given_found": 0.48585954877661264,
+  "cell_accuracy": 0.11749788672865596,
+  "dot_errors_by_position": [
+   396,
+   626,
+   649,
+   409,
+   306,
+   479
+  ]
+ },
+ "Mixed: synthetic + Angelina": {
+  "split": "test",
+  "images": 50,
+  "cells": 13013,
+  "found": 0.6851609928533006,
+  "precision": 0.7038206504578466,
+  "dots_right_given_found": 0.8946837146702558,
+  "cell_accuracy": 0.6130023822331515,
+  "dot_errors_by_position": [
+   139,
+   237,
+   190,
+   216,
+   293,
+   322
+  ]
+ }
+}
