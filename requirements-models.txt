@@ -1,0 +1,10 @@
+# Models and data (Mark). Only needed to train, or to run the YOLO reader / transformer.
+ultralytics==8.4.226
+opencv-python
+torch
+numpy
+sympy
+
+# MathCAT (MathML -> UEB braille) is NOT on PyPI. It is only needed to regenerate data/ueb_pairs.jsonl.
+# We call the Rust crate through a small CLI in mathcat_cli/ (cargo build --release, then
+# MATHCAT_RULES=<crate>/Rules). The trained models do not need it at runtime.

@@ -1,7 +1,5 @@
-ultralytics==8.4.226
-torch
-opencv-python
-numpy
-pandas
-sympy
+# Infra (Caden). Enough to run evaluate.py, plots.py and app.py with the lookup baseline.
+streamlit
 matplotlib
+pandas
+rapidfuzz
